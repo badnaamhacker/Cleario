@@ -1,0 +1,6 @@
+{
+  "name": "Cleario",
+  "description": "Smart group expense tracker with advanced settlements, custom categories, budget tracking, trash system, activity history, and data backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
